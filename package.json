@@ -1,0 +1,23 @@
+{
+  "name": "course-playground",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/DreamStormm/course-playground#readme",
+  "bugs": {
+    "url": "https://github.com/DreamStormm/course-playground/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DreamStormm/course-playground.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node -e "console.log('ok')"",
+    "lint": "echo "lint placeholder"",
+    "format": "echo "format placeholder""
+  }
+}
